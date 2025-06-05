@@ -12,6 +12,9 @@ if awk '
     { code = code $0 "\n" }
     END { if (code ~ /@/) exit 0; else exit 1 }
 ' ../top.sv; then
+    echo "Modo incorreto: você não pode usar Verilog comportamental."
+    exit 1
+else
     if diff test.out test.ok >/dev/null; then
         echo "OK"
     else
@@ -22,7 +25,4 @@ if awk '
         cat test.out
         exit 1
     fi
-else
-    echo "Modo incorreto: você não pode usar Verilog comportamental."
-    exit 1
 fi
