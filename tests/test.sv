@@ -33,7 +33,7 @@ module test;
     shifter_Y_out, shifter_k_out);
 
   initial 
-    if (!$value$plusargs("testcase=%d", testcase)) begin
+    #10 if (!$value$plusargs("testcase=%d", testcase)) begin
       $display("ERRO: parametro +testcase nao informado");
       $finish;
     end else if (testcase == 0) begin
@@ -75,6 +75,6 @@ module test;
     end
   
   initial
-    #100 $finish;
+    #420 $finish;
 
 endmodule
