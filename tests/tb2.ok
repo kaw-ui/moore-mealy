@@ -1,0 +1,11 @@
+Testando priority_encoder:
+W = 1010, priority_encoder_Y_out = xx, priority_encoder_Z_out = x
+W = 0101, priority_encoder_Y_out = 10, priority_encoder_Z_out = 1
+W = 1010, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1
+W = 0101, priority_encoder_Y_out = 10, priority_encoder_Z_out = 1
+W = 1011, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1
+W = 0111, priority_encoder_Y_out = 10, priority_encoder_Z_out = 1
+W = 1111, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1
+W = 1110, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1
+W = 1101, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1
+W = 1010, priority_encoder_Y_out = 11, priority_encoder_Z_out = 1

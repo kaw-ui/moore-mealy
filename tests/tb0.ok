@@ -1,0 +1,12 @@
+Testando mux4to1:
+W = 1110, S = 11, mux4to1_out = x
+W = 1101, S = 11, mux4to1_out = 1
+W = 1010, S = 11, mux4to1_out = 0
+W = 0100, S = 11, mux4to1_out = 0
+W = 1001, S = 10, mux4to1_out = 0
+W = 0010, S = 01, mux4to1_out = 0
+W = 0101, S = 10, mux4to1_out = 0
+W = 1011, S = 00, mux4to1_out = 1
+W = 0110, S = 01, mux4to1_out = 1
+W = 1101, S = 10, mux4to1_out = 0
+W = 1011, S = 01, mux4to1_out = 0

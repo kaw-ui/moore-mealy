@@ -1,0 +1,12 @@
+Testando compare:
+A = 1110, B = 1010, compareAeqB = x, compareAgtB = x, compareAltB = x
+A = 1101, B = 0101, compareAeqB = 0, compareAgtB = 1, compareAltB = 0
+A = 1010, B = 1011, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 0100, B = 0111, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 1001, B = 1110, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 0010, B = 1101, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 0101, B = 1010, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 1011, B = 0101, compareAeqB = 0, compareAgtB = 1, compareAltB = 0
+A = 0110, B = 1010, compareAeqB = 0, compareAgtB = 0, compareAltB = 1
+A = 1101, B = 0101, compareAeqB = 0, compareAgtB = 1, compareAltB = 0
+A = 1011, B = 1011, compareAeqB = 1, compareAgtB = 0, compareAltB = 0
