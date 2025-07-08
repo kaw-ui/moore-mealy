@@ -1,43 +1,22 @@
-Testando mux8to2:
-W = 01111101, S = 01, mux8to2_out = 11
-W = 11111010, S = 10, mux8to2_out = 11
-W = 11110100, S = 01, mux8to2_out = 01
-W = 11101001, S = 11, mux8to2_out = 11
-W = 11010010, S = 11, mux8to2_out = 11
-W = 10100101, S = 11, mux8to2_out = 10
-W = 01001011, S = 11, mux8to2_out = 01
-W = 10010110, S = 10, mux8to2_out = 01
-W = 00101101, S = 01, mux8to2_out = 11
-W = 01011011, S = 10, mux8to2_out = 01
-W = 10110110, S = 00, mux8to2_out = 10
-W = 01101100, S = 01, mux8to2_out = 11
-W = 11011001, S = 10, mux8to2_out = 01
-W = 10110011, S = 01, mux8to2_out = 00
-W = 01100111, S = 11, mux8to2_out = 01
-W = 11001110, S = 10, mux8to2_out = 00
-W = 10011101, S = 01, mux8to2_out = 11
-W = 00111010, S = 11, mux8to2_out = 00
-W = 01110101, S = 10, mux8to2_out = 11
-W = 11101010, S = 00, mux8to2_out = 10
-W = 11010101, S = 01, mux8to2_out = 01
-W = 10101011, S = 11, mux8to2_out = 10
-W = 01010111, S = 11, mux8to2_out = 01
-W = 10101110, S = 10, mux8to2_out = 10
-W = 01011101, S = 01, mux8to2_out = 11
-W = 10111011, S = 10, mux8to2_out = 11
-W = 01110110, S = 01, mux8to2_out = 01
-W = 11101101, S = 10, mux8to2_out = 10
-W = 11011010, S = 01, mux8to2_out = 10
-W = 10110101, S = 11, mux8to2_out = 10
-W = 01101010, S = 11, mux8to2_out = 01
-W = 11010101, S = 10, mux8to2_out = 01
-W = 10101011, S = 01, mux8to2_out = 10
-W = 01010110, S = 11, mux8to2_out = 01
-W = 10101101, S = 10, mux8to2_out = 10
-W = 01011010, S = 01, mux8to2_out = 10
-W = 10110100, S = 10, mux8to2_out = 11
-W = 01101000, S = 01, mux8to2_out = 10
-W = 11010001, S = 10, mux8to2_out = 01
-W = 10100011, S = 01, mux8to2_out = 00
-W = 01000110, S = 11, mux8to2_out = 01
-W = 10001100, S = 10, mux8to2_out = 00
+VCD info: dumpfile dump.vcd opened for output.
+VCD warning: $dumpvars: Package ($unit) is not dumpable with VCD.
+Testando Moore:
+Time:  100, rst: 0, w: 0, z_moore: 0
+Time:  150, rst: 1, w: 0, z_moore: 0
+Time:  250, rst: 0, w: 0, z_moore: 0
+Time:  350, rst: 0, w: 1, z_moore: 0
+Time:  450, rst: 0, w: 0, z_moore: 0
+Time:  550, rst: 0, w: 1, z_moore: 0
+Time:  650, rst: 0, w: 0, z_moore: 0
+Time:  850, rst: 0, w: 1, z_moore: 0
+Time:  900, rst: 0, w: 1, z_moore: 1
+Time:  950, rst: 0, w: 0, z_moore: 1
+Time: 1000, rst: 0, w: 0, z_moore: 0
+Time: 1150, rst: 0, w: 1, z_moore: 0
+Time: 1200, rst: 0, w: 1, z_moore: 1
+Time: 1300, rst: 0, w: 1, z_moore: 0
+Time: 1350, rst: 0, w: 0, z_moore: 0
+Time: 1550, rst: 0, w: 1, z_moore: 0
+Time: 1600, rst: 0, w: 1, z_moore: 1
+Time: 1650, rst: 0, w: 0, z_moore: 1
+Time: 1700, rst: 0, w: 0, z_moore: 0
